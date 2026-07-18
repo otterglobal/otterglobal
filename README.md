@@ -1,52 +1,50 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Otter+Global;Modern+Digital+Experiences." />
+# <span style="color:#3B82F6;">🦦 Otter Global</span>
 
-<p align="center">
-Building fast, beautiful and conversion-focused digital products.
-</p>
+### Modern Digital Experiences.
 
-<p align="center">
-Websites • Landing Pages • Web Apps • No-Code
-</p>
+Building fast, beautiful, and conversion-focused digital products.
 
-<p align="center">
-<a href="#">Portfolio</a> •
-<a href="#">Instagram</a> •
-<a href="#">Contact</a>
-</p>
+**Websites • Landing Pages • Web Apps • No-Code**
+
+<br>
+
+**🌍 Worldwide** • **📩 @otter.global**
 
 </div>
 
 ---
 
-## About
-
-Otter Global is a modern web agency helping startups, creators and businesses establish a powerful online presence.
-
-We craft digital experiences that are visually refined, technically robust, and built with performance in mind.
-
----
-
-## Services
+## What We Do
 
 ```text
-◉ Modern Business Websites
-◉ High-Converting Landing Pages
-◉ SaaS Marketing Websites
-◉ Custom Web Applications
-◉ Framer Development
-◉ Webflow Development
-◉ WordPress Development
-◉ Website Redesign
-◉ Performance Optimization
-◉ Ongoing Maintenance
+✦ Modern Business Websites
+✦ High-Converting Landing Pages
+✦ Custom Web Applications
+✦ Framer & Webflow Development
+✦ WordPress Solutions
+✦ Website Redesigns
+✦ Performance & SEO Optimization
+✦ Ongoing Support & Maintenance
 ```
 
 ---
 
-## Stack
+## Our Approach
+
+```text
+Design with Purpose
+Build for Performance
+Focus on User Experience
+Optimize for Conversions
+Deliver with Precision
+```
+
+---
+
+## Tech Stack
 
 <p align="center">
 
@@ -56,29 +54,8 @@ We craft digital experiences that are visually refined, technically robust, and 
 
 ---
 
-## Principles
-
-```text
-Minimal by Design
-Fast by Default
-Built for Growth
-Designed to Convert
-Quality over Quantity
-```
-
----
-
-## Currently
-
-- Building modern digital experiences.
-- Looking for exciting collaborations.
-- Open to freelance and agency partnerships.
-
----
-
 <div align="center">
 
-### Let's build something remarkable.
+### Building digital experiences that leave a lasting impression.
 
 </div>
-
