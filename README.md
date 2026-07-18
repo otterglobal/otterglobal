@@ -1,54 +1,84 @@
-```md
+````md
 <div align="center">
 
-# 🦦 Otter Global
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Otter+Global;Modern+Digital+Experiences." />
 
-### Building websites people remember.
+<p align="center">
+Building fast, beautiful and conversion-focused digital products.
+</p>
 
-Modern Websites • Landing Pages • Web Apps • No-Code Solutions
+<p align="center">
+Websites • Landing Pages • Web Apps • No-Code
+</p>
 
-🌍 Worldwide • ⚡ Fast • 🎯 Conversion Focused
+<p align="center">
+<a href="#">Portfolio</a> •
+<a href="#">Instagram</a> •
+<a href="#">Contact</a>
+</p>
+
+</div>
 
 ---
 
-We help startups, creators, and businesses build beautiful digital experiences that are fast, scalable, and designed to grow.
+## About
 
-<br>
+Otter Global is a modern web agency helping startups, creators and businesses establish a powerful online presence.
 
-## ✦ Services
+We craft digital experiences that are visually refined, technically robust, and built with performance in mind.
 
-✦ Modern Websites  
-✦ High-Converting Landing Pages  
-✦ Custom Web Applications  
-✦ Framer Development  
-✦ Webflow Development  
-✦ WordPress Development  
-✦ UI/UX Design  
-✦ Website Maintenance
+---
 
-<br>
+## Services
 
-## ✦ Technologies
+```text
+◉ Modern Business Websites
+◉ High-Converting Landing Pages
+◉ SaaS Marketing Websites
+◉ Custom Web Applications
+◉ Framer Development
+◉ Webflow Development
+◉ WordPress Development
+◉ Website Redesign
+◉ Performance Optimization
+◉ Ongoing Maintenance
+```
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,tailwind,firebase,figma,git,github,vscode" />
+---
+
+## Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,tailwind,firebase,figma,git,github,vercel" />
+
 </p>
 
-<br>
+---
 
-## ✦ Philosophy
+## Principles
 
-> Less clutter. More impact.
+```text
+Minimal by Design
+Fast by Default
+Built for Growth
+Designed to Convert
+Quality over Quantity
+```
 
-Every project is designed with simplicity, performance, and user experience at its core.
+---
 
-<br>
+## Currently
 
-## ✦ Let's Build Together
+- Building modern digital experiences.
+- Looking for exciting collaborations.
+- Open to freelance and agency partnerships.
 
-Whether you're launching your first startup or scaling an established business, we're here to create experiences that stand out.
+---
 
-📩 **Open an issue or reach out to collaborate.**
+<div align="center">
+
+### Let's build something remarkable.
 
 </div>
-```
+````
