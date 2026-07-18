@@ -1,4 +1,4 @@
-````md
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Otter+Global;Modern+Digital+Experiences." />
@@ -81,4 +81,4 @@ Quality over Quantity
 ### Let's build something remarkable.
 
 </div>
-````
+
