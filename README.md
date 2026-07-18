@@ -1,82 +1,54 @@
-# 🦦 OtterGlobal
+```md
+<div align="center">
 
-## Building Digital Experiences That Drive Growth 🚀
+# 🦦 Otter Global
 
-OtterGlobal is a web and app development agency focused on creating modern, scalable, and high-performance digital solutions for businesses, startups, and individuals.
+### Building websites people remember.
 
-We transform ideas into reliable digital products through clean design, powerful technology, and user-focused development.
+Modern Websites • Landing Pages • Web Apps • No-Code Solutions
 
----
-
-## 💼 Our Services
-
-### 🌐 Website Development
-Building modern websites that represent brands and help businesses grow.
-
-- Business websites
-- Portfolio websites
-- Custom web solutions
-
-### 🚀 Landing Page Development
-Creating fast and conversion-focused landing pages.
-
-- Product landing pages
-- Marketing pages
-- Startup landing websites
-
-### ⚡ Full Stack Development
-Developing complete web applications with modern technologies.
-
-- Custom dashboards
-- Business applications
-- Scalable web platforms
+🌍 Worldwide • ⚡ Fast • 🎯 Conversion Focused
 
 ---
 
-## 🛠️ Technology Stack
+We help startups, creators, and businesses build beautiful digital experiences that are fast, scalable, and designed to grow.
 
-### Frontend
-- React.js
-- Next.js
-- Tailwind CSS
-- Modern UI Libraries
+<br>
 
-### Backend
-- Node.js
-- Express.js
+## ✦ Services
 
-### Database
-- MongoDB
-- SQL
+✦ Modern Websites  
+✦ High-Converting Landing Pages  
+✦ Custom Web Applications  
+✦ Framer Development  
+✦ Webflow Development  
+✦ WordPress Development  
+✦ UI/UX Design  
+✦ Website Maintenance
 
-### Development Tools
-- Git & GitHub
-- REST APIs
-- Cloud Deployment
+<br>
 
----
+## ✦ Technologies
 
-## 🎯 Our Mission
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,tailwind,firebase,figma,git,github,vscode" />
+</p>
 
-To help businesses build their digital presence with modern technology, innovative solutions, and quality development.
+<br>
 
----
+## ✦ Philosophy
 
-## 🚀 What We Focus On
+> Less clutter. More impact.
 
-- Scalable web applications
-- Clean and responsive interfaces
-- Real-world business solutions
-- Modern software development practices
+Every project is designed with simplicity, performance, and user experience at its core.
 
----
+<br>
 
-## 🤝 Let's Build Something Together
+## ✦ Let's Build Together
 
-Have an idea? We would love to turn it into a digital solution.
+Whether you're launching your first startup or scaling an established business, we're here to create experiences that stand out.
 
-📱 Instagram: @otter.global
+📩 **Open an issue or reach out to collaborate.**
 
----
-
-⭐ Follow OtterGlobal for development updates and upcoming projects.
+</div>
+```
