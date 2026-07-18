@@ -45,7 +45,7 @@ We believe every digital experience should be purposeful, performant, and built 
 ## Technology
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,tailwind,firebase,figma,git,github,vercel" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,tailwind,firebase,figma,git,vercel" />
 </p>
 
 ---
