@@ -1,61 +1,58 @@
 
 <div align="center">
 
-# <span style="color:#3B82F6;">🦦 Otter Global</span>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=30&duration=3500&pause=1200&color=3B82F6&center=true&vCenter=true&width=650&lines=Otter+Global;Modern+Digital+Experiences." />
 
-### Modern Digital Experiences.
+<p align="center">
+Building exceptional digital products for startups, businesses, and modern brands.
+</p>
 
-Building fast, beautiful, and conversion-focused digital products.
+<p align="center">
+Websites • Landing Pages • Web Applications • No-Code Solutions
+</p>
 
-**Websites • Landing Pages • Web Apps • No-Code**
-
-<br>
-
-**🌍 Worldwide** • **📩 @otter.global**
+<p align="center">
+🌍 Worldwide &nbsp;&nbsp;•&nbsp;&nbsp; 📩 @otter.global
+</p>
 
 </div>
 
 ---
 
-## What We Do
+## What We Deliver
 
 ```text
-✦ Modern Business Websites
-✦ High-Converting Landing Pages
-✦ Custom Web Applications
-✦ Framer & Webflow Development
-✦ WordPress Solutions
-✦ Website Redesigns
-✦ Performance & SEO Optimization
-✦ Ongoing Support & Maintenance
+◆ Modern Business Websites
+◆ High-Converting Landing Pages
+◆ Custom Web Applications
+◆ Framer Development
+◆ Webflow Development
+◆ UI/UX Design Systems
+◆ Performance & SEO Optimization
+◆ Ongoing Support & Maintenance
 ```
 
 ---
 
-## Our Approach
+## Our Philosophy
 
-```text
-Design with Purpose
-Build for Performance
-Focus on User Experience
-Optimize for Conversions
-Deliver with Precision
-```
+> Great products are more than beautiful interfaces.
+
+We believe every digital experience should be purposeful, performant, and built to create measurable business impact. Every project is crafted with clarity, precision, and a relentless focus on quality.
 
 ---
 
-## Tech Stack
+## Technology
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,tailwind,firebase,figma,git,github,vercel" />
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,tailwind,firebase,figma,git,github,vercel" />
 </p>
 
 ---
 
 <div align="center">
 
-### Building digital experiences that leave a lasting impression.
+### Building products that people love to use.
 
 </div>
+
